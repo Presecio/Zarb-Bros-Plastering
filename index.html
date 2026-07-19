@@ -369,8 +369,15 @@
     .form-row{grid-template-columns:1fr;gap:0;}
   }
   @media (max-width:640px){
-    .brand img{width:64px;height:64px;}
-    .brand-text .name{font-size:17px;}
+    .navrow{gap:10px;}
+    .nav-actions{gap:10px;}
+    .nav-actions > .btn-primary{display:none;}
+    .brand{gap:10px;min-width:0;}
+    .brand img{width:46px;height:46px;flex-shrink:0;}
+    .brand-text{min-width:0;}
+    .brand-text .name{font-size:15px;white-space:nowrap;}
+    .brand-text .tag{font-size:8.5px;letter-spacing:.18em;}
+    header.scrolled .brand img{width:40px;height:40px;}
     section{padding:72px 0;}
     .hero{padding:120px 0 50px;}
     .hero-ctas{flex-direction:column;align-items:stretch;}
